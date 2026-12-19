@@ -22,21 +22,5 @@ We work with a Forward Deployed Engineering (FDE) mindset focused on real-world 
 - GBRadar: [gbradar.com](https://gbradar.com)
 - Excuse Me: [excuseme.food](https://excuseme.food)
 - Founder LinkedIn: [Jiangcheng (Tory) Liu](https://www.linkedin.com/in/jiangcheng-tory-liu/)
-- Email: samadhi.svip@gmail.com
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Email: Email: samadhi.svip@gmail.com
 
