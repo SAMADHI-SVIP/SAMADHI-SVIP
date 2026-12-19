@@ -1,21 +1,42 @@
-# SAMADHI — Vertical AI Software & Custom AI Smart Hardware
+# SAMADHI — Vertical AI B2B Software for Global SMEs
 
-Building vertical AI applications, multi-agent workflows, and custom AI smart hardware for international enterprises and real-world commercial scenarios.
+We build practical, EU-compliant vertical AI software and multi-agent workflows for international SMEs and commercial operators.
 
-## What We Build
+## Products
 
-- **Vertical AI & Multi-Agent Software**: Turning complex industry workflows into deployable AI software powered by multi-agent orchestration and vertical small language models (SLMs).
-- **Custom AI Smart Hardware**: Leveraging China's supply chain, industrial hardware design capabilities, and Shenzhen's hardware ecosystem to design, prototype, and customize AI smart hardware tailored to enterprise and scenario-specific needs.
-- **AI-Powered Commercial Intelligence & Operations**: Practical cross-platform AI software (iOS, Android, Web) for global business intelligence, hospitality, and everyday service operations.
+| Product | What It Does | Website |
+| --- | --- | --- |
+| **GBRadar** | Cross-border B2B commercial intelligence engine delivering source-backed, verified company profiles for exporting SMEs | [gbradar.com](https://gbradar.com) |
+| **Excuse Me** | Multilingual QR ordering, AI menu digitization, voice/text AI waiter, and EU 14-allergen labeling SaaS for hospitality | [excuseme.food](https://excuseme.food) |
 
 ## How We Build
 
-We operate with a Forward Deployed Engineering (FDE) mindset built for real-world commercial delivery:
+We work with a Forward Deployed Engineering (FDE) mindset focused on real-world commercial delivery:
 
-- **Problem-First & Stakeholder-Aligned**: Start from concrete customer workflows, regulatory realities, and end-user clarity rather than building technology for its own sake.
-- **Pragmatic End-to-End Execution**: Define clear system boundaries, prioritize deployability and compliance from day one, and keep shipping tight, closed-loop iterations.
-- **Multi-Agent Orchestration**: Combine vertical small language models (SLMs), multi-agent workflows, and modular software/hardware integration to turn complex operational tasks into reliable production tools.
+- **Problem-First**: Start from concrete customer workflows, regulatory realities (GDPR, EU AI Act), and 10-second usability rather than technology for its own sake.
+- **Pragmatic End-to-End Execution**: Clear system boundaries, production reliability across iOS, Android, and Web, and tight closed-loop shipping.
+- **Multi-Agent Architecture**: Modular multi-agent orchestration backed by domain-specific vertical small language models (SLMs, in development).
 
-## Contact
+## Links & Contact
 
+- GBRadar: [gbradar.com](https://gbradar.com)
+- Excuse Me: [excuseme.food](https://excuseme.food)
+- Founder LinkedIn: [Jiangcheng (Tory) Liu](https://www.linkedin.com/in/jiangcheng-tory-liu/)
 - Email: samadhi.svip@gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
