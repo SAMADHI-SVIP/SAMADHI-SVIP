@@ -19,16 +19,3 @@ We operate with a Forward Deployed Engineering (FDE) mindset built for real-worl
 ## Contact
 
 - Email: samadhi.svip@gmail.com
-
-
-
-
-
-
-
-
-
-
-
-
-
